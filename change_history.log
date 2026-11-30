@@ -2347,3 +2347,7 @@ KeyError: "Columnas requeridas no encontradas en el archivo de 2026: ['CATEGORÍ
 [2026-11-29 03:52:52] El archivo no ha cambiado de tamaño desde la última verificación.
 [2026-11-29 12:21:54] El archivo no ha cambiado de tamaño desde la última verificación.
 [2026-11-29 18:14:17] El archivo no ha cambiado de tamaño desde la última verificación.
+[2026-11-29 23:17:30] Intento 1: Fallo en la conexión (Remote end closed connection without response).
+[2026-11-29 23:17:40] Intento 2: Fallo en la conexión (Remote end closed connection without response).
+[2026-11-29 23:17:50] Intento 3: Fallo en la conexión (Remote end closed connection without response).
+[2026-11-29 23:17:50] Monitoreo abortado: No se pudo obtener un tamaño de archivo válido (> 0 bytes) tras los reintentos.
